@@ -23,8 +23,8 @@ Simpletik is a simple and smart to-do list application built with Next.js. It al
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
-    cd simpletik
+    git clone https://github.com/Optimized-Brain/Todo-Manager-with-AI-Assignment.git
+    cd Todo-Manager-with-AI-Assignment
     ```
 
 2.  **Install dependencies:**
